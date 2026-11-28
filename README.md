@@ -17,4 +17,5 @@ speaker resistance is 8 ohm .
 currently it is working nearly input vpp is 0.7 volts
 or you can directly able to connect computer headphone jack  to our trrs jack via aux cable .
 
-also breadbord working video i am attaching so you can look in to that.
+also breadbord working video, i am attaching so you can look in to that.
+in video you are going to see lots of resistors ,they are where because i dont have exact resistance value so i have to make combination to get right resistance.
