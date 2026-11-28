@@ -1,0 +1,22 @@
+Info: Processing symbol 'C1:Capacitor_THT:C_Radial_D5.0mm_H7.0mm_P2.00mm'.
+Info: Processing symbol 'J1:Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical'.
+Info: Processing symbol 'J2:Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical'.
+Info: Processing symbol 'J3:Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical'.
+Info: Processing symbol 'Q1:Package_TO_SOT_THT:TO-126-3_Vertical'.
+Info: Processing symbol 'R1:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal'.
+Info: Processing symbol 'R2:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R4:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Added J3 (footprint 'Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical').
+Changed REF** reference designator to J3.
+Changed J3 value from PinSocket_1x02_P2.54mm_Vertical to Conn_01x02_Socket.
+Updated J3 symbol association from  to /dbb0d4b2-255d-4fe2-9d19-beb7933bbd58.
+Updated J3 fields.
+Updated J3 sheetname to '/'.
+Updated J3 sheetfile to 'Class_A_Amplifier_kicad.kicad_sch'.
+Updated J3 footprint filters to 'Connector*:*_1x??_*'.
+Connected J3 pin 2 to Net-(J1-Pin_3).
+Connected J3 pin 1 to Net-(J2-Pin_1).
+Updated J3 unit metadata.
+
+
+Info: Total warnings: 0, errors: 0.
